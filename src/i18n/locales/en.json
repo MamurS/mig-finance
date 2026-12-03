@@ -5,12 +5,18 @@
     "language": "Language"
   },
   "nav": {
-    "journal": "Journal",
-    "accounts": "Chart of accounts",
-    "events": "Events",
+    "dashboard": "Dashboard",
+    "accounting": "Accounting",
+    "entries": "Journal Entries",
+    "items": "Journal Items",
+    "operations": "Operations",
+    "events": "Source Events",
     "exceptions": "Exceptions",
-    "trial_balance": "Trial balance",
-    "posting_rules": "Posting rules"
+    "reporting": "Reporting",
+    "trial_balance": "Trial Balance",
+    "configuration": "Configuration",
+    "accounts": "Chart of Accounts",
+    "posting_rules": "Posting Rules"
   },
   "auth": {
     "title": "Sign in",
@@ -20,7 +26,6 @@
     "sign_out": "Sign out"
   },
   "journal": {
-    "title": "Journal entries",
     "entry_date": "Date",
     "entry_no": "Entry #",
     "description": "Description",
@@ -28,21 +33,21 @@
     "credit": "Credit",
     "amount": "Amount",
     "amount_uzs": "Amount, UZS",
-    "currency": "Currency",
     "is_demo": "Demo",
-    "empty": "No entries",
-    "storno_of": "Storno of {{id}}"
+    "empty": "No entries"
   },
   "common": {
     "loading": "Loading…",
     "error": "Could not load the data",
     "prev": "Previous",
     "next": "Next",
-    "page": "Page {{page}} of {{pages}}"
+    "remove": "Remove",
+    "filters": "Filters",
+    "group_by": "Group By",
+    "month": "Month",
+    "none": "None"
   },
   "accounts": {
-    "title": "Chart of accounts",
-    "hint": "Reference only. Entries are posted from business events through posting rules, not by picking accounts here.",
     "empty": "No accounts",
     "code": "Code",
     "name": "Account",
@@ -55,11 +60,10 @@
       "equity": "Equity",
       "income": "Income",
       "expense": "Expense"
-    }
+    },
+    "search": "Search code or name…"
   },
   "events": {
-    "title": "Source events",
-    "hint": "Every business event received from a source system, and what happened to it.",
     "empty": "No events",
     "event_date": "Event date",
     "external_id": "External ID",
@@ -74,11 +78,14 @@
       "posted": "Posted",
       "exception": "Exception",
       "unprocessed": "Not processed"
-    }
+    },
+    "search": "Search ID, contract or type…",
+    "status_received": "Received",
+    "payload_tab": "Original payload",
+    "rate": "Exchange rate",
+    "processed": "Processed on"
   },
   "exceptions": {
-    "title": "Exceptions queue",
-    "hint": "Events that could not be posted automatically. Nothing uncertain posts silently.",
     "empty": "No exceptions — every event was posted",
     "created": "Queued",
     "reason": "Reason",
@@ -88,10 +95,10 @@
       "approved": "Approved",
       "rejected": "Rejected",
       "overridden": "Overridden"
-    }
+    },
+    "search": "Search reason…"
   },
   "trial_balance": {
-    "title": "Trial balance",
     "hint": "Opening balance, turnover and closing balance per account, in UZS. Demo data only — not a statutory report.",
     "entity": "Entity",
     "from": "From",
@@ -106,12 +113,53 @@
     "invalid_period": "The start date must not be after the end date"
   },
   "posting_rules": {
-    "title": "Posting rules",
-    "hint": "How each event type becomes a journal entry. A rule is never edited: a change is a new row with its own validity dates.",
     "empty": "No posting rules",
     "valid": "Valid",
     "approval": "Approval",
     "approved": "Approved",
-    "not_approved": "Not approved"
+    "not_approved": "Not approved",
+    "search": "Search event type…"
+  },
+  "entries": {
+    "search": "Search description…",
+    "filter_regular": "Regular entries",
+    "filter_storno": "Storno entries",
+    "group_kind": "Entry kind",
+    "kind_storno": "Storno",
+    "kind_regular": "Regular",
+    "status_posted": "Posted",
+    "status_reversed": "Reversed",
+    "status_storno": "Storno",
+    "entity": "Entity",
+    "period": "Period",
+    "source_event": "Source event",
+    "posting_rule": "Posting rule",
+    "created": "Posted on",
+    "reverses": "Reverses entry",
+    "reversed_by": "Reversed by",
+    "period_status": {
+      "open": "open",
+      "closing": "closing",
+      "closed": "closed"
+    }
+  },
+  "items": {
+    "search": "Search contract…",
+    "account": "Account",
+    "partner": "Partner",
+    "product": "Product",
+    "contract": "Contract",
+    "entry": "Entry",
+    "label": "Label",
+    "empty": "No journal items"
+  },
+  "dashboard": {
+    "turnover": "Turnover, all time",
+    "no_postings": "No postings yet",
+    "stornos_one": "{{count}} storno",
+    "stornos_other": "{{count}} stornos",
+    "events_label": "received from source systems",
+    "exceptions_label": "waiting for a decision",
+    "recent": "Latest journal entries"
   }
 }

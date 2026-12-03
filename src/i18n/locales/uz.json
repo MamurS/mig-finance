@@ -5,11 +5,17 @@
     "language": "Til"
   },
   "nav": {
-    "journal": "Provodkalar jurnali",
-    "accounts": "Hisoblar rejasi",
+    "dashboard": "Umumiy koʻrinish",
+    "accounting": "Buxgalteriya",
+    "entries": "Provodkalar jurnali",
+    "items": "Provodka qatorlari",
+    "operations": "Operatsiyalar",
     "events": "Hodisalar",
     "exceptions": "Istisnolar",
+    "reporting": "Hisobotlar",
     "trial_balance": "Aylanma-qoldiq qaydnomasi",
+    "configuration": "Sozlamalar",
+    "accounts": "Hisoblar rejasi",
     "posting_rules": "Provodka qoidalari"
   },
   "auth": {
@@ -20,7 +26,6 @@
     "sign_out": "Chiqish"
   },
   "journal": {
-    "title": "Provodkalar jurnali",
     "entry_date": "Sana",
     "entry_no": "Provodka №",
     "description": "Tavsif",
@@ -28,21 +33,21 @@
     "credit": "Kredit",
     "amount": "Summa",
     "amount_uzs": "Summa, UZS",
-    "currency": "Valyuta",
     "is_demo": "Demo",
-    "empty": "Provodkalar yoʻq",
-    "storno_of": "Storno {{id}}"
+    "empty": "Provodkalar yoʻq"
   },
   "common": {
     "loading": "Yuklanmoqda…",
     "error": "Maʼlumotlarni yuklab boʻlmadi",
     "prev": "Orqaga",
     "next": "Oldinga",
-    "page": "{{page}}-sahifa, jami {{pages}}"
+    "remove": "Olib tashlash",
+    "filters": "Filtrlar",
+    "group_by": "Guruhlash",
+    "month": "Oy",
+    "none": "Koʻrsatilmagan"
   },
   "accounts": {
-    "title": "Hisoblar rejasi",
-    "hint": "Maʼlumotnoma. Provodkalar bu yerda hisob tanlash orqali emas, biznes-hodisalardan provodka qoidalari boʻyicha shakllanadi.",
     "empty": "Hisoblar yoʻq",
     "code": "Kod",
     "name": "Hisob",
@@ -55,11 +60,10 @@
       "equity": "Kapital",
       "income": "Daromad",
       "expense": "Xarajat"
-    }
+    },
+    "search": "Kod yoki nom boʻyicha qidirish…"
   },
   "events": {
-    "title": "Hodisalar",
-    "hint": "Manba tizimlardan olingan barcha biznes-hodisalar va ularni qayta ishlash natijasi.",
     "empty": "Hodisalar yoʻq",
     "event_date": "Hodisa sanasi",
     "external_id": "Tashqi ID",
@@ -74,11 +78,14 @@
       "posted": "Oʻtkazilgan",
       "exception": "Istisno",
       "unprocessed": "Qayta ishlanmagan"
-    }
+    },
+    "search": "ID, shartnoma yoki tur boʻyicha qidirish…",
+    "status_received": "Qabul qilingan",
+    "payload_tab": "Asl maʼlumotlar",
+    "rate": "Kurs",
+    "processed": "Qayta ishlangan"
   },
   "exceptions": {
-    "title": "Istisnolar navbati",
-    "hint": "Avtomatik oʻtkazib boʻlmagan hodisalar. Noaniq narsa jimgina oʻtkazilmaydi.",
     "empty": "Istisnolar yoʻq — barcha hodisalar oʻtkazilgan",
     "created": "Navbatga qoʻyilgan",
     "reason": "Sabab",
@@ -88,10 +95,10 @@
       "approved": "Tasdiqlangan",
       "rejected": "Rad etilgan",
       "overridden": "Qoʻlda oʻzgartirilgan"
-    }
+    },
+    "search": "Sabab boʻyicha qidirish…"
   },
   "trial_balance": {
-    "title": "Aylanma-qoldiq qaydnomasi",
     "hint": "Har bir hisob boʻyicha boshlangʻich qoldiq, aylanma va yakuniy qoldiq, UZS da. Faqat demo maʼlumotlar — rasmiy hisobot emas.",
     "entity": "Tashkilot",
     "from": "Dan",
@@ -106,12 +113,53 @@
     "invalid_period": "Boshlanish sanasi tugash sanasidan keyin boʻlmasligi kerak"
   },
   "posting_rules": {
-    "title": "Provodka qoidalari",
-    "hint": "Har bir hodisa turi qanday provodkaga aylanishi. Qoida tahrirlanmaydi: oʻzgarish — oʻz amal qilish muddatiga ega yangi qator.",
     "empty": "Provodka qoidalari yoʻq",
     "valid": "Amal qiladi",
     "approval": "Tasdiqlash",
     "approved": "Tasdiqlangan",
-    "not_approved": "Tasdiqlanmagan"
+    "not_approved": "Tasdiqlanmagan",
+    "search": "Hodisa turi boʻyicha qidirish…"
+  },
+  "entries": {
+    "search": "Tavsif boʻyicha qidirish…",
+    "filter_regular": "Oddiy provodkalar",
+    "filter_storno": "Storno provodkalar",
+    "group_kind": "Provodka turi",
+    "kind_storno": "Storno",
+    "kind_regular": "Oddiy",
+    "status_posted": "Oʻtkazilgan",
+    "status_reversed": "Storno qilingan",
+    "status_storno": "Storno",
+    "entity": "Tashkilot",
+    "period": "Davr",
+    "source_event": "Manba hodisa",
+    "posting_rule": "Provodka qoidasi",
+    "created": "Oʻtkazilgan sana",
+    "reverses": "Storno qilinadigan provodka",
+    "reversed_by": "Storno qilgan provodka",
+    "period_status": {
+      "open": "ochiq",
+      "closing": "yopilmoqda",
+      "closed": "yopiq"
+    }
+  },
+  "items": {
+    "search": "Shartnoma boʻyicha qidirish…",
+    "account": "Hisob",
+    "partner": "Kontragent",
+    "product": "Mahsulot",
+    "contract": "Shartnoma",
+    "entry": "Provodka",
+    "label": "Tavsif",
+    "empty": "Provodka qatorlari yoʻq"
+  },
+  "dashboard": {
+    "turnover": "Butun davr uchun aylanma",
+    "no_postings": "Hali provodkalar yoʻq",
+    "stornos_one": "{{count}} ta storno",
+    "stornos_other": "{{count}} ta storno",
+    "events_label": "manba tizimlardan olingan",
+    "exceptions_label": "qaror kutmoqda",
+    "recent": "Soʻnggi provodkalar"
   }
 }

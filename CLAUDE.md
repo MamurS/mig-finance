@@ -21,6 +21,12 @@
 - Three locales: en, ru, uz
 - Key format: `section.component.key`
 
+## UI conventions
+- ERP-style shell: top menu bar with sections, a dashboard, list views and record forms
+- Every list uses `ControlPanel` (breadcrumbs, search facets, Filters, Group By, pager) and `DataList` from `src/components/ui/`
+- Rows open a record form (`Sheet`, `StatusBar`, `FieldGroup`, `Notebook`); screens live in `src/views/`
+- Search, filters and paging run on the server; Group By folds the rows of the current page
+
 ## Testing
 - Unit tests in `src/__tests__/`
 - Contract tests for posting rules in `src/__tests__/posting_rules/`
