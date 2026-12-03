@@ -8,7 +8,9 @@
     "journal": "Provodkalar jurnali",
     "accounts": "Hisoblar rejasi",
     "events": "Hodisalar",
-    "exceptions": "Istisnolar"
+    "exceptions": "Istisnolar",
+    "trial_balance": "Aylanma-qoldiq qaydnomasi",
+    "posting_rules": "Provodka qoidalari"
   },
   "auth": {
     "title": "Kirish",
@@ -28,7 +30,8 @@
     "amount_uzs": "Summa, UZS",
     "currency": "Valyuta",
     "is_demo": "Demo",
-    "empty": "Provodkalar yoʻq"
+    "empty": "Provodkalar yoʻq",
+    "storno_of": "Storno {{id}}"
   },
   "common": {
     "loading": "Yuklanmoqda…",
@@ -86,5 +89,29 @@
       "rejected": "Rad etilgan",
       "overridden": "Qoʻlda oʻzgartirilgan"
     }
+  },
+  "trial_balance": {
+    "title": "Aylanma-qoldiq qaydnomasi",
+    "hint": "Har bir hisob boʻyicha boshlangʻich qoldiq, aylanma va yakuniy qoldiq, UZS da. Faqat demo maʼlumotlar — rasmiy hisobot emas.",
+    "entity": "Tashkilot",
+    "from": "Dan",
+    "to": "Gacha",
+    "opening": "Boshlangʻich qoldiq",
+    "turnover": "Aylanma",
+    "closing": "Yakuniy qoldiq",
+    "total": "Jami",
+    "balanced": "Debet kreditga teng",
+    "unbalanced": "Debet kreditga teng emas",
+    "empty": "Ushbu davr oxirigacha provodkalar yoʻq",
+    "invalid_period": "Boshlanish sanasi tugash sanasidan keyin boʻlmasligi kerak"
+  },
+  "posting_rules": {
+    "title": "Provodka qoidalari",
+    "hint": "Har bir hodisa turi qanday provodkaga aylanishi. Qoida tahrirlanmaydi: oʻzgarish — oʻz amal qilish muddatiga ega yangi qator.",
+    "empty": "Provodka qoidalari yoʻq",
+    "valid": "Amal qiladi",
+    "approval": "Tasdiqlash",
+    "approved": "Tasdiqlangan",
+    "not_approved": "Tasdiqlanmagan"
   }
 }

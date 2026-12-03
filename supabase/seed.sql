@@ -113,3 +113,17 @@ SELECT post_event(
   '2024-06-01', 'MIG', 'DMS', 'DEMO_BROKER_01',
   'DMS-2024-001', 3500000, 'UZS', 1, '{"note":"Demo DMS claim payout"}', true
 );
+
+-- A premium keyed twice by mistake, then corrected by storno (never by delete).
+SELECT post_event(
+  'DMS-POLICY-2024-001-PREMIUM-DUP', 'MANUAL', 'premium_earned',
+  '2024-04-02', 'MIG', 'DMS', 'DEMO_POLICYHOLDER_01',
+  'DMS-2024-001', 12000000, 'UZS', 1, '{"note":"Demo: premium keyed twice in error"}', true
+);
+
+SELECT storno_entry(
+  (SELECT je.id FROM journal_entries je
+     JOIN source_events se ON se.id = je.source_event_id
+    WHERE se.external_id = 'DMS-POLICY-2024-001-PREMIUM-DUP' AND NOT je.is_storno),
+  'Demo: duplicate of DMS-POLICY-2024-001-PREMIUM'
+);

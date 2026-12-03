@@ -46,7 +46,14 @@ export function JournalView() {
                     <td className="code" title={e.id}>
                       {e.id.slice(0, 8)}
                     </td>
-                    <td>{lang === 'ru' ? e.description_ru : e.description_en}</td>
+                    <td>
+                      {e.is_storno && (
+                        <span className="tag tag-rejected storno" title={e.storno_of ?? undefined}>
+                          {t('journal.storno_of', { id: e.storno_of?.slice(0, 8) })}
+                        </span>
+                      )}
+                      {lang === 'ru' ? e.description_ru : e.description_en}
+                    </td>
                     <td>{accountsOn(e.journal_lines, 'debit')}</td>
                     <td>{accountsOn(e.journal_lines, 'credit')}</td>
                     <td className="num">{amountFmt.format(sideTotal(e.journal_lines, 'debit'))}</td>

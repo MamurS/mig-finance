@@ -12,7 +12,7 @@
 - Supabase project: see `.env.local` (not committed)
 - All DB changes via migration files in `supabase/migrations/`
 - Append-only postings: never DELETE or UPDATE journal_lines
-- Corrections via storno (reverse entry), not deletion
+- Corrections via storno (reverse entry), not deletion: `storno_entry(entry_id, reason)`
 - Idempotent event API: check `source_events.external_id` before inserting
 - Demo data: all Phase 1 entries must have `is_demo = true`
 
@@ -26,3 +26,4 @@
 - Contract tests for posting rules in `src/__tests__/posting_rules/`
 - Run: `npm test`
 - DB pipeline check against a throwaway local Postgres: `scripts/verify_db.sh`
+- CI runs lint, tests, build and the DB check on every pull request
