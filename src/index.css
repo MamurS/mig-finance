@@ -55,3 +55,15 @@ button[type='submit'] { background: var(--accent); border-color: var(--accent); 
   background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
 }
 .signin label { display: grid; gap: 4px; font-size: 0.85rem; color: var(--muted); }
+
+.hint { color: var(--muted); margin: -8px 0 16px; max-width: 70ch; }
+tr.inactive { opacity: 0.5; }
+.tag {
+  display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.8rem; white-space: nowrap;
+  color: #344054; background: #eef0f3; border: 1px solid #d8dce2;
+}
+.tag-posted, .tag-approved, .tag-income { color: #05603a; background: #e3f6ec; border-color: #a9dfc0; }
+.tag-exception, .tag-pending { color: #93370d; background: #fef0c7; border-color: #f7cf7a; }
+.tag-rejected, .tag-expense { color: #b42318; background: #fde8e6; border-color: #f5b5ae; }
+.tag-asset { color: #1f4e8c; background: #e8eef7; border-color: #b9cce6; }
+.tag-liability, .tag-overridden { color: #5b3a9b; background: #efe9fa; border-color: #cfc0ec; }

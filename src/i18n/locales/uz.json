@@ -1,5 +1,9 @@
 {
-  "app": { "title": "MIG Finance", "demo_badge": "DEMO REJIMI", "language": "Til" },
+  "app": {
+    "title": "MIG Finance",
+    "demo_badge": "DEMO REJIMI",
+    "language": "Til"
+  },
   "nav": {
     "journal": "Provodkalar jurnali",
     "accounts": "Hisoblar rejasi",
@@ -24,11 +28,63 @@
     "amount_uzs": "Summa, UZS",
     "currency": "Valyuta",
     "is_demo": "Demo",
+    "empty": "Provodkalar yoʻq"
+  },
+  "common": {
     "loading": "Yuklanmoqda…",
-    "empty": "Provodkalar yoʻq",
-    "error": "Jurnalni yuklab boʻlmadi",
+    "error": "Maʼlumotlarni yuklab boʻlmadi",
     "prev": "Orqaga",
     "next": "Oldinga",
     "page": "{{page}}-sahifa, jami {{pages}}"
+  },
+  "accounts": {
+    "title": "Hisoblar rejasi",
+    "hint": "Maʼlumotnoma. Provodkalar bu yerda hisob tanlash orqali emas, biznes-hodisalardan provodka qoidalari boʻyicha shakllanadi.",
+    "empty": "Hisoblar yoʻq",
+    "code": "Kod",
+    "name": "Hisob",
+    "type": "Turi",
+    "nsfo": "BHMS №5",
+    "ifrs": "MHXS",
+    "types": {
+      "asset": "Aktiv",
+      "liability": "Majburiyat",
+      "equity": "Kapital",
+      "income": "Daromad",
+      "expense": "Xarajat"
+    }
+  },
+  "events": {
+    "title": "Hodisalar",
+    "hint": "Manba tizimlardan olingan barcha biznes-hodisalar va ularni qayta ishlash natijasi.",
+    "empty": "Hodisalar yoʻq",
+    "event_date": "Hodisa sanasi",
+    "external_id": "Tashqi ID",
+    "source": "Manba",
+    "event_type": "Hodisa turi",
+    "product": "Mahsulot",
+    "counterparty": "Kontragent",
+    "amount": "Summa",
+    "amount_uzs": "Summa, UZS",
+    "outcome": "Natija",
+    "outcomes": {
+      "posted": "Oʻtkazilgan",
+      "exception": "Istisno",
+      "unprocessed": "Qayta ishlanmagan"
+    }
+  },
+  "exceptions": {
+    "title": "Istisnolar navbati",
+    "hint": "Avtomatik oʻtkazib boʻlmagan hodisalar. Noaniq narsa jimgina oʻtkazilmaydi.",
+    "empty": "Istisnolar yoʻq — barcha hodisalar oʻtkazilgan",
+    "created": "Navbatga qoʻyilgan",
+    "reason": "Sabab",
+    "status": "Holat",
+    "statuses": {
+      "pending": "Kutilmoqda",
+      "approved": "Tasdiqlangan",
+      "rejected": "Rad etilgan",
+      "overridden": "Qoʻlda oʻzgartirilgan"
+    }
   }
 }
