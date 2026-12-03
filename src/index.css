@@ -1,0 +1,57 @@
+:root {
+  --text: #1f2430;
+  --muted: #667085;
+  --bg: #f6f7f9;
+  --surface: #fff;
+  --border: #dfe3e8;
+  --accent: #1f4e8c;
+  --demo: #c2570c;
+  --demo-bg: #ffedd5;
+  --error: #b42318;
+  font: 15px/1.45 system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1 { font-size: 1.4rem; margin: 0 0 16px; }
+
+.topbar {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 10px 20px; background: var(--surface); border-bottom: 1px solid var(--border);
+}
+.topbar nav a { color: var(--muted); text-decoration: none; padding: 4px 8px; border-radius: 6px; }
+.topbar nav a.active { color: var(--accent); background: #e8eef7; font-weight: 600; }
+.spacer { flex: 1; }
+main { padding: 20px; max-width: 1280px; margin: 0 auto; }
+
+.badge-demo {
+  display: inline-block; padding: 1px 8px; border-radius: 999px;
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em;
+  color: var(--demo); background: var(--demo-bg); border: 1px solid #fdba74;
+}
+
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 9px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+th { font-size: 0.8rem; color: var(--muted); font-weight: 600; white-space: nowrap; background: #fafbfc; }
+tbody tr:last-child td { border-bottom: 0; }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nowrap { white-space: nowrap; }
+.code { font-family: ui-monospace, Consolas, monospace; font-size: 0.9em; color: var(--muted); }
+
+button, select, input {
+  font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text);
+}
+button { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+button:disabled { opacity: 0.5; cursor: default; }
+button[type='submit'] { background: var(--accent); border-color: var(--accent); color: #fff; justify-content: center; }
+.pager { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-top: 12px; color: var(--muted); }
+.error { color: var(--error); }
+
+.signin {
+  max-width: 340px; margin: 48px auto; padding: 24px; display: grid; gap: 14px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+}
+.signin label { display: grid; gap: 4px; font-size: 0.85rem; color: var(--muted); }

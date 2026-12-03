@@ -1,0 +1,34 @@
+{
+  "app": { "title": "MIG Finance", "demo_badge": "ДЕМО-РЕЖИМ", "language": "Язык" },
+  "nav": {
+    "journal": "Журнал проводок",
+    "accounts": "План счетов",
+    "events": "События",
+    "exceptions": "Исключения"
+  },
+  "auth": {
+    "title": "Вход",
+    "email": "Эл. почта",
+    "password": "Пароль",
+    "sign_in": "Войти",
+    "sign_out": "Выйти"
+  },
+  "journal": {
+    "title": "Журнал проводок",
+    "entry_date": "Дата",
+    "entry_no": "№ проводки",
+    "description": "Описание",
+    "debit": "Дебет",
+    "credit": "Кредит",
+    "amount": "Сумма",
+    "amount_uzs": "Сумма, UZS",
+    "currency": "Валюта",
+    "is_demo": "Демо",
+    "loading": "Загрузка…",
+    "empty": "Проводок нет",
+    "error": "Не удалось загрузить журнал",
+    "prev": "Назад",
+    "next": "Вперёд",
+    "page": "Стр. {{page}} из {{pages}}"
+  }
+}

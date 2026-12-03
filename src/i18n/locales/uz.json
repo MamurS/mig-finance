@@ -1,0 +1,34 @@
+{
+  "app": { "title": "MIG Finance", "demo_badge": "DEMO REJIMI", "language": "Til" },
+  "nav": {
+    "journal": "Provodkalar jurnali",
+    "accounts": "Hisoblar rejasi",
+    "events": "Hodisalar",
+    "exceptions": "Istisnolar"
+  },
+  "auth": {
+    "title": "Kirish",
+    "email": "Elektron pochta",
+    "password": "Parol",
+    "sign_in": "Kirish",
+    "sign_out": "Chiqish"
+  },
+  "journal": {
+    "title": "Provodkalar jurnali",
+    "entry_date": "Sana",
+    "entry_no": "Provodka №",
+    "description": "Tavsif",
+    "debit": "Debet",
+    "credit": "Kredit",
+    "amount": "Summa",
+    "amount_uzs": "Summa, UZS",
+    "currency": "Valyuta",
+    "is_demo": "Demo",
+    "loading": "Yuklanmoqda…",
+    "empty": "Provodkalar yoʻq",
+    "error": "Jurnalni yuklab boʻlmadi",
+    "prev": "Orqaga",
+    "next": "Oldinga",
+    "page": "{{page}}-sahifa, jami {{pages}}"
+  }
+}
