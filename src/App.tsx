@@ -7,7 +7,9 @@ import { AccountsView } from './components/AccountsView'
 import { EventsView } from './components/EventsView'
 import { ExceptionsView } from './components/ExceptionsView'
 import { JournalView } from './components/JournalView'
+import { PostingRulesView } from './components/PostingRulesView'
 import { SignIn } from './components/SignIn'
+import { TrialBalanceView } from './components/TrialBalanceView'
 import { supabase } from './lib/supabase'
 
 const LOCALES = ['ru', 'en', 'uz'] as const
@@ -37,7 +39,9 @@ export default function App() {
             <NavLink to="/journal">{t('nav.journal')}</NavLink>
             <NavLink to="/events">{t('nav.events')}</NavLink>
             <NavLink to="/exceptions">{t('nav.exceptions')}</NavLink>
+            <NavLink to="/trial-balance">{t('nav.trial_balance')}</NavLink>
             <NavLink to="/accounts">{t('nav.accounts')}</NavLink>
+            <NavLink to="/posting-rules">{t('nav.posting_rules')}</NavLink>
           </nav>
         )}
         <span className="spacer" />
@@ -66,7 +70,9 @@ export default function App() {
             <Route path="/journal" element={<JournalView />} />
             <Route path="/events" element={<EventsView />} />
             <Route path="/exceptions" element={<ExceptionsView />} />
+            <Route path="/trial-balance" element={<TrialBalanceView />} />
             <Route path="/accounts" element={<AccountsView />} />
+            <Route path="/posting-rules" element={<PostingRulesView />} />
             <Route path="*" element={<Navigate to="/journal" replace />} />
           </Routes>
         )}

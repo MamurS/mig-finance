@@ -8,7 +8,9 @@
     "journal": "Journal",
     "accounts": "Chart of accounts",
     "events": "Events",
-    "exceptions": "Exceptions"
+    "exceptions": "Exceptions",
+    "trial_balance": "Trial balance",
+    "posting_rules": "Posting rules"
   },
   "auth": {
     "title": "Sign in",
@@ -28,7 +30,8 @@
     "amount_uzs": "Amount, UZS",
     "currency": "Currency",
     "is_demo": "Demo",
-    "empty": "No entries"
+    "empty": "No entries",
+    "storno_of": "Storno of {{id}}"
   },
   "common": {
     "loading": "Loading…",
@@ -86,5 +89,29 @@
       "rejected": "Rejected",
       "overridden": "Overridden"
     }
+  },
+  "trial_balance": {
+    "title": "Trial balance",
+    "hint": "Opening balance, turnover and closing balance per account, in UZS. Demo data only — not a statutory report.",
+    "entity": "Entity",
+    "from": "From",
+    "to": "To",
+    "opening": "Opening balance",
+    "turnover": "Turnover",
+    "closing": "Closing balance",
+    "total": "Total",
+    "balanced": "Debits equal credits",
+    "unbalanced": "Debits do not equal credits",
+    "empty": "No postings up to the end of this period",
+    "invalid_period": "The start date must not be after the end date"
+  },
+  "posting_rules": {
+    "title": "Posting rules",
+    "hint": "How each event type becomes a journal entry. A rule is never edited: a change is a new row with its own validity dates.",
+    "empty": "No posting rules",
+    "valid": "Valid",
+    "approval": "Approval",
+    "approved": "Approved",
+    "not_approved": "Not approved"
   }
 }
