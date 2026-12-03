@@ -1,6 +1,5 @@
+import { PAGE_SIZE } from './format'
 import { supabase } from './supabase'
-
-export const JOURNAL_PAGE_SIZE = 50
 
 export interface JournalAccount {
   code: string
@@ -27,8 +26,8 @@ export interface JournalEntry {
 }
 
 /** One page of journal entries with their lines. Phase 1: demo entries only. */
-export async function fetchJournalPage(page: number): Promise<{ entries: JournalEntry[]; total: number }> {
-  const from = page * JOURNAL_PAGE_SIZE
+export async function fetchJournalPage(page: number): Promise<{ rows: JournalEntry[]; total: number }> {
+  const from = page * PAGE_SIZE
   const { data, error, count } = await supabase
     .from('journal_entries')
     .select(
@@ -39,10 +38,10 @@ export async function fetchJournalPage(page: number): Promise<{ entries: Journal
     .eq('is_demo', true)
     .order('entry_date', { ascending: true })
     .order('id', { ascending: true })
-    .range(from, from + JOURNAL_PAGE_SIZE - 1)
+    .range(from, from + PAGE_SIZE - 1)
 
   if (error) throw error
-  return { entries: (data ?? []) as unknown as JournalEntry[], total: count ?? 0 }
+  return { rows: (data ?? []) as unknown as JournalEntry[], total: count ?? 0 }
 }
 
 /** Sum of one side of an entry, in UZS. */

@@ -3,6 +3,9 @@ import type { Session } from '@supabase/supabase-js'
 import { LogOut } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Navigate, NavLink, Route, Routes } from 'react-router-dom'
+import { AccountsView } from './components/AccountsView'
+import { EventsView } from './components/EventsView'
+import { ExceptionsView } from './components/ExceptionsView'
 import { JournalView } from './components/JournalView'
 import { SignIn } from './components/SignIn'
 import { supabase } from './lib/supabase'
@@ -32,6 +35,9 @@ export default function App() {
         {session && (
           <nav>
             <NavLink to="/journal">{t('nav.journal')}</NavLink>
+            <NavLink to="/events">{t('nav.events')}</NavLink>
+            <NavLink to="/exceptions">{t('nav.exceptions')}</NavLink>
+            <NavLink to="/accounts">{t('nav.accounts')}</NavLink>
           </nav>
         )}
         <span className="spacer" />
@@ -58,6 +64,9 @@ export default function App() {
         ) : (
           <Routes>
             <Route path="/journal" element={<JournalView />} />
+            <Route path="/events" element={<EventsView />} />
+            <Route path="/exceptions" element={<ExceptionsView />} />
+            <Route path="/accounts" element={<AccountsView />} />
             <Route path="*" element={<Navigate to="/journal" replace />} />
           </Routes>
         )}

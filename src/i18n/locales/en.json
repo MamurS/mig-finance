@@ -1,5 +1,9 @@
 {
-  "app": { "title": "MIG Finance", "demo_badge": "DEMO MODE", "language": "Language" },
+  "app": {
+    "title": "MIG Finance",
+    "demo_badge": "DEMO MODE",
+    "language": "Language"
+  },
   "nav": {
     "journal": "Journal",
     "accounts": "Chart of accounts",
@@ -24,11 +28,63 @@
     "amount_uzs": "Amount, UZS",
     "currency": "Currency",
     "is_demo": "Demo",
+    "empty": "No entries"
+  },
+  "common": {
     "loading": "Loading…",
-    "empty": "No entries",
-    "error": "Could not load the journal",
+    "error": "Could not load the data",
     "prev": "Previous",
     "next": "Next",
     "page": "Page {{page}} of {{pages}}"
+  },
+  "accounts": {
+    "title": "Chart of accounts",
+    "hint": "Reference only. Entries are posted from business events through posting rules, not by picking accounts here.",
+    "empty": "No accounts",
+    "code": "Code",
+    "name": "Account",
+    "type": "Type",
+    "nsfo": "NSFO No. 5",
+    "ifrs": "IFRS",
+    "types": {
+      "asset": "Asset",
+      "liability": "Liability",
+      "equity": "Equity",
+      "income": "Income",
+      "expense": "Expense"
+    }
+  },
+  "events": {
+    "title": "Source events",
+    "hint": "Every business event received from a source system, and what happened to it.",
+    "empty": "No events",
+    "event_date": "Event date",
+    "external_id": "External ID",
+    "source": "Source",
+    "event_type": "Event type",
+    "product": "Product",
+    "counterparty": "Counterparty",
+    "amount": "Amount",
+    "amount_uzs": "Amount, UZS",
+    "outcome": "Outcome",
+    "outcomes": {
+      "posted": "Posted",
+      "exception": "Exception",
+      "unprocessed": "Not processed"
+    }
+  },
+  "exceptions": {
+    "title": "Exceptions queue",
+    "hint": "Events that could not be posted automatically. Nothing uncertain posts silently.",
+    "empty": "No exceptions — every event was posted",
+    "created": "Queued",
+    "reason": "Reason",
+    "status": "Status",
+    "statuses": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "overridden": "Overridden"
+    }
   }
 }
